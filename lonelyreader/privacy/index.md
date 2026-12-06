@@ -5,7 +5,7 @@ title: LonelyReader Privacy Policy
 
 
 **Effective date:** December 5, 2026
-**Provider:** Richard Huang, a sole proprietor in Ontario, Canada · [CONTACT EMAIL]
+**Provider:** Richard Huang, a sole proprietor in Ontario, Canada · lonelyreader.support@gmail.com
 
 ## Summary
 
@@ -50,7 +50,7 @@ The app is not directed at children under 13 and we do not knowingly collect dat
 Because we hold no personal data about you, there is nothing for us to access, correct or delete.
 You can remove everything the app stores by deleting the app, and its iCloud data in
 Settings > [your name] > iCloud > Manage Account Storage. If you have a question, contact
-[CONTACT EMAIL].
+lonelyreader.support@gmail.com.
 
 ## Changes
 

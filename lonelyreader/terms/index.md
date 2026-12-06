@@ -6,7 +6,7 @@ title: LonelyReader Terms of Use
 
 **Effective date:** December 5, 2026
 **Provider:** Richard Huang ("we", "us")
-**Contact:** [CONTACT EMAIL]
+**Contact:** lonelyreader.support@gmail.com
 
 These Terms of Use ("Terms") govern your use of the LonelyReader app for iPhone, iPad and Apple
 Watch, including its widgets and share extension (the "App"). We are a sole proprietor based in Ontario, Canada. They supplement Apple's Licensed
@@ -207,4 +207,4 @@ applicable there, without regard to conflict-of-law rules, except where the law 
 Terms is found unenforceable, the rest remains in effect. Apple and its subsidiaries are
 third-party beneficiaries of these Terms as provided in the Apple EULA.
 
-Questions: [CONTACT EMAIL]
+Questions: lonelyreader.support@gmail.com
