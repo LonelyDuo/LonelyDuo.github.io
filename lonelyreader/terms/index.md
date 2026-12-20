@@ -37,23 +37,13 @@ run on your device, rather than by a human narrator. These include:
 
 - **Kokoro voices**, based on the Kokoro-82M model by hexgrad (Apache License 2.0). Voices labelled
   as blended or signature voices are our modifications of Kokoro voices.
-- **Supertonic voices**, based on the Supertonic-3 model by Supertone Inc., as converted for Apple
-  devices by FluidInference, licensed under the BigScience Open RAIL-M License (the "Supertonic
-  License").
 - **Apple system voices**, provided by iOS under Apple's terms.
 
 The App downloads model and voice files from third-party hosts (currently Hugging Face) the first
 time you choose a voice. Credits and the full license texts are available in the App
 under Settings > Help > Acknowledgements and at https://lonelyduo.github.io/lonelyreader/licenses/.
 
-### 3.2 Notice: Supertonic voices are subject to use restrictions
-
-The Supertonic-3 model and its derivatives are subject to paragraph 5 of the Supertonic License,
-including the use restrictions set out in its Attachment A. A copy of the Supertonic License is
-provided in the App and at https://lonelyduo.github.io/lonelyreader/licenses/. By using a Supertonic voice you agree to comply with paragraph 5
-of the Supertonic License.
-
-### 3.3 Prohibited uses of AI voices
+### 3.2 Prohibited uses of AI voices
 
 You agree not to use any AI voice in the App, or any audio it produces (including audio you
 record, capture or otherwise save from the App):
@@ -99,29 +89,27 @@ enforcement, immigration or asylum processes, such as predicting that an individ
 fraud or a crime (for example, by text profiling, drawing causal relationships between assertions
 made in documents, or indiscriminate and arbitrarily-targeted use).
 
-These restrictions apply to every AI voice in the App, not only Supertonic voices, so that one rule
-covers all of them.
+These restrictions apply to every AI voice in the App.
 
-### 3.4 Machine-generated audio
+### 3.3 Machine-generated audio
 
 Audio produced by AI voices is machine generated. If you share, publish or play such audio for
 others outside your own private listening, you must clearly disclose that it is machine generated
 and is not a recording of a real person.
 
-### 3.5 No rights in a voice
+### 3.4 No rights in a voice
 
 Buying or unlocking a voice gives you the right to use that voice inside the App under these
 Terms. It does not give you ownership of, or exclusive rights to, the voice, the model or its
 sound. Voice names are our own labels and do not refer to, or imply endorsement by, any real person,
-company or other voice product. Neither Supertone Inc., FluidInference nor hexgrad endorses the
-App.
+company or other voice product. Neither FluidInference nor hexgrad endorses the App.
 
-### 3.6 Updates and enforcement
+### 3.5 Updates and enforcement
 
 We may update, replace or remove an AI voice, for example when its provider releases a new version
 or restricts a use, and we make reasonable efforts to use current versions of the models. If we
-reasonably believe you are using an AI voice in breach of Section 3.3, we may disable AI voices for
-you or end your access to the App under Section 8. Section 3.3 is intended to be enforceable by us,
+reasonably believe you are using an AI voice in breach of Section 3.2, we may disable AI voices for
+you or end your access to the App under Section 8. Section 3.2 is intended to be enforceable by us,
 and these Terms preserve the licensors' rights under their licenses.
 
 ## 4. Purchases and subscriptions
@@ -191,7 +179,7 @@ consumer that cannot be waived.
 ## 8. Ending your access
 
 You may stop using the App at any time by deleting it. We may suspend or end your access if you
-seriously or repeatedly breach these Terms, including Section 3.3. Sections 2, 3.3 to 3.5, and 5
+seriously or repeatedly breach these Terms, including Section 3.2. Sections 2, 3.2 to 3.4, and 5
 to 10 survive.
 
 ## 9. Changes
