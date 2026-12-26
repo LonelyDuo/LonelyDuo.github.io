@@ -4,7 +4,7 @@ title: LonelyReader Terms of Use
 # LonelyReader Terms of Use
 
 
-**Effective date:** December 5, 2026
+**Effective date:** December 26, 2026
 **Provider:** Richard Huang ("we", "us")
 **Contact:** lonelyreader.support@gmail.com
 
@@ -27,6 +27,12 @@ pages you choose from websites you choose.
 You are responsible for the pages and works you open, save or listen to in the App, and for having
 the right to access them. The App is for your personal, non-commercial reading and listening. Do
 not use it to copy, republish or distribute works you do not have the right to share.
+
+Do not use the App to open, save or translate works that you know were published without the rights
+holder's permission, or to get around a paywall, login, encryption or other protection.
+
+If you are a rights holder with a concern about the App, write to lonelyreader.support@gmail.com
+with the work, the address and your contact details, and we will respond.
 
 ## 3. AI voices
 
