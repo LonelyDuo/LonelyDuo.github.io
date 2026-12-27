@@ -132,7 +132,7 @@ Pro is offered as:
 - **Monthly:** US$6.99 per month, auto-renewing.
 - **Yearly:** US$39.99 per year, auto-renewing, with a 7-day free trial for eligible new
   subscribers.
-- **Lifetime:** US$159.99, a one-time purchase that does not renew.
+- **Lifetime:** US$99.99, a one-time purchase that does not renew.
 
 Prices are shown in the App before you buy and may differ by country, currency and taxes. The
 price in the App Store at the time of purchase is the price that applies.
