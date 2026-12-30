@@ -123,7 +123,7 @@ and these Terms preserve the licensors' rights under their licenses.
 ### 4.1 LonelyReader Pro
 
 The App is free to download and use. Comic translation and AI chapter recaps are free. The free
-version lets you keep up to 10 novels and comics in your library at once. LonelyReader Pro adds an
+version lets you keep up to 20 novels and comics in your library at once. LonelyReader Pro adds an
 unlimited library, neural and character voices (free users get a short daily taste), name tagging,
 Apple Watch and widget features, and any other features the App marks as Pro.
 
