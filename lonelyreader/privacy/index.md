@@ -4,7 +4,7 @@ title: LonelyReader Privacy Policy
 # LonelyReader Privacy Policy
 
 
-**Effective date:** December 5, 2026
+**Effective date:** January 1, 2027
 **Provider:** Richard Huang, a sole proprietor in Ontario, Canada · lonelyreader.support@gmail.com
 
 ## Summary
@@ -32,6 +32,9 @@ The app connects to other parties only to do what you ask:
   and voice files from Hugging Face (huggingface.co). Hugging Face receives your IP address and the
   name of the file requested, under its own privacy policy. A pronunciation dictionary is also
   downloaded from GitHub (raw.githubusercontent.com) in the same way. No text you read is sent.
+- **A daily check for comic translation.** While you translate comics, the app looks at a small file on
+  our website once a day to see whether its AI art fill may still be used. The website is hosted by
+  GitHub, which receives your IP address. Your comics are never sent: the fill runs on your device.
 - **Apple services.** iCloud sync, Apple Watch sync, translation language downloads and App Store
   purchases are handled by Apple under Apple's privacy policy.
 
